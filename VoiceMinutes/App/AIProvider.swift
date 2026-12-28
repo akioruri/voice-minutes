@@ -98,7 +98,7 @@ struct ProviderConfiguration: Sendable {
     var serviceURL: URL? {
         let address = baseURL.trimmingCharacters(in: .whitespacesAndNewlines)
         guard let components = URLComponents(string: address),
-              let scheme = components.scheme?.lowercased(), ["https", "http"].contains(scheme),
+              components.scheme?.lowercased() == "https",
               let host = components.host, !host.isEmpty,
               components.user == nil, components.password == nil,
               components.query == nil, components.fragment == nil else { return nil }

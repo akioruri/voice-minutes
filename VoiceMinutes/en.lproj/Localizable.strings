@@ -358,6 +358,7 @@ Use only facts that appear in the transcript; never invent. Output Markdown.
 "settings.openModels" = "Open Model Settings";
 "minutes.aiNotice" = "AI-generated minutes. Verify important details.";
 "consent.title" = "Allow Cloud AI Processing?";
+"consent.liveAudio" = "Live transcription streams microphone audio to %@ while recording. Decline to record without live transcription.";
 "consent.audio" = "Audio goes to %@ for transcription.";
 "consent.meetingText" = "For minutes and analysis, relevant transcript text, notes, marks, and prompts go to %@.";
 "consent.prompt" = "To generate a prompt, your description and existing template go to %@.";
@@ -390,7 +391,7 @@ Use only facts that appear in the transcript; never invent. Output Markdown.
 "transcript.approximate" = "Approximately %@";
 "recording.interrupted" = "Recording was interrupted. Check the audio captured so far and start a new recording to continue.";
 "recording.marksCount" = "%lld marks";
-"settings.invalidServiceURL" = "Enter an HTTP or HTTPS base URL without credentials, a query or a fragment.";
+"settings.invalidServiceURL" = "Enter an HTTPS base URL without credentials, a query or a fragment.";
 
 "settings.key.add" = "Add";
 "settings.key.edit" = "Edit";
@@ -414,3 +415,6 @@ Use only facts that appear in the transcript; never invent. Output Markdown.
 "settings.searchModels" = "Search or enter a model ID";
 "settings.refreshModels" = "Refresh models";
 "settings.useModel" = "Use “%@”";
+
+"privacy.title" = "Privacy Policy";
+"privacy.body" = "2026-12-28 · Akio Ruri\n\nObtain consent before recording. Voice Minutes stores recordings, imported copies, transcripts, marks, notes and minutes on your device. Local transcription uses Apple’s on-device models, which may require a download. The developer runs no server receiving meeting content, serves no ads and does not track users.\n\nIf enabled in Settings › General, sync stores meeting data in your private iCloud database. Audio follows your upload settings. Disabling sync or uploads leaves existing cloud data intact. Permanently delete meetings in Recently Deleted and keep sync enabled until deletion syncs across devices. Manage exports and backups separately.\n\nCloud AI is optional. With permission, live and recorded transcription send audio to your selected service. Minutes and analysis send relevant transcripts, notes, marks and prompts. Prompt generation sends your description and original prompt. Cloud summaries send text even after local transcription. Choose only trusted endpoints, including OpenAI, Mistral, MiniMax or your own service.\n\nAPI keys stay in the local Keychain and authenticate requests to configured services, including model listings. Clear keys or reset permissions in Settings › Models. Reset applies to future tasks and cannot interrupt ongoing work or recall sent data. Providers process and retain data under their own policies. Contact them for deletion.\n\nFor privacy questions, contact the developer via GitHub Issues below. Posts are public. Omit personal information, meeting content and keys.";

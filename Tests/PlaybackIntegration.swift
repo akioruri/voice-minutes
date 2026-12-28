@@ -88,6 +88,7 @@ struct PlaybackIntegration {
         let permissions = CloudPermissions(defaults: defaults)
         let url = "https://example.invalid/v1"
         let audio = CloudDestination(.audio, provider: .openAICompatible, baseURL: url)
+        let live = CloudDestination(.liveAudio, provider: .openAICompatible, baseURL: url)
         let text = CloudDestination(.meetingText, provider: .openAICompatible, baseURL: url)
         let prompt = CloudDestination(.prompt, provider: .openAICompatible, baseURL: url)
         let alternate = CloudDestination(.meetingText, provider: .openAICompatible, baseURL: url + "/new")
@@ -104,7 +105,7 @@ struct PlaybackIntegration {
         precondition(permissions.approved.isEmpty)
         permissions.resolve(permissions.pending!, allow: true)
         let allowed = await second.value
-        precondition(allowed && !permissions.allows(prompt) && !permissions.allows(alternate))
+        precondition(allowed && !permissions.allows(live) && !permissions.allows(prompt) && !permissions.allows(alternate))
         let reopened = CloudPermissions(defaults: defaults)
         precondition(reopened.allows(audio) && reopened.allows(text))
         reopened.reset()

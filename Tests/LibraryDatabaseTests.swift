@@ -221,7 +221,7 @@ struct LibraryDatabaseTests {
         let cleaned = try CloudAIService(provider: .openAICompatible, configuration: config).modelListRequest()
         precondition(cleaned.url?.absoluteString == "https://example.test/v1/models")
         precondition(cleaned.value(forHTTPHeaderField: "Authorization") == "Bearer test-key")
-        for invalid in ["relative", "https://", "ftp://example.test", "https://name@example.test",
+        for invalid in ["relative", "http://example.test", "https://", "ftp://example.test", "https://name@example.test",
                         "https://example.test/?key=value", "https://example.test/#fragment"] {
             config.baseURL = invalid
             precondition(!config.isConfigured(for: \.transcriptionModel))

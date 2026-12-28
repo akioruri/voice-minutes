@@ -13,6 +13,18 @@ struct GeneralSettingsView: View {
 
         Form {
             Section {
+                DisclosureGroup {
+                    Text(verbatim: InterfaceLanguage.current.text("privacy.body"))
+                        .fixedSize(horizontal: false, vertical: true)
+                        .textSelection(.enabled)
+                    Link("github.com/akioruri/voice-minutes/issues",
+                         destination: URL(string: "https://github.com/akioruri/voice-minutes/issues")!)
+                } label: {
+                    Label(InterfaceLanguage.current.text("privacy.title"), systemImage: "hand.raised")
+                }
+            }
+
+            Section {
                 Picker(selection: $settings.interfaceLanguage) {
                     ForEach(InterfaceLanguage.allCases) { language in
                         Text(verbatim: language.displayName)

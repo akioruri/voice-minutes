@@ -242,7 +242,7 @@ final class RecordingTranscript {
             self.engine = engine
             try engine.start()
 
-            let socket = URLSession.shared.webSocketTask(with: request)
+            let socket = AITransport.session.webSocketTask(with: request)
             self.socket = socket
             socket.resume()
             task = Task { [weak self] in

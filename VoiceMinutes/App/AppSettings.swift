@@ -26,6 +26,10 @@ final class AppSettings {
     var openModelsRequested = false
     let cloudPermissions = CloudPermissions()
 
+    var liveAudioDestination: CloudDestination {
+        CloudDestination(.liveAudio, provider: transcriptionProvider, baseURL: transcriptionBaseURL)
+    }
+
     var audioDestination: CloudDestination {
         CloudDestination(.audio, provider: transcriptionProvider, baseURL: transcriptionBaseURL)
     }
@@ -565,7 +569,7 @@ enum SettingsError: LocalizedError {
 /// Keep authorization specific to both the data being shared and its destination.
 /// Neither credentials nor URLs are stored in the permission list.
 struct CloudDestination: Equatable {
-    enum Purpose: String { case audio, meetingText, prompt }
+    enum Purpose: String { case audio, liveAudio, meetingText, prompt }
 
     let purpose: Purpose
     let name: String

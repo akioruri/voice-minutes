@@ -1,5 +1,26 @@
 import Foundation
 
+/// Never forward meeting content or credentials to a redirected endpoint.
+nonisolated final class AITransport: NSObject, URLSessionTaskDelegate {
+    static let session: URLSession = {
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.httpShouldSetCookies = false
+        configuration.urlCache = nil
+        configuration.urlCredentialStorage = nil
+        return URLSession(configuration: configuration, delegate: AITransport(), delegateQueue: nil)
+    }()
+
+    func urlSession(
+        _ session: URLSession,
+        task: URLSessionTask,
+        willPerformHTTPRedirection response: HTTPURLResponse,
+        newRequest request: URLRequest,
+        completionHandler: @escaping @Sendable (URLRequest?) -> Void
+    ) {
+        completionHandler(nil)
+    }
+}
+
 /// Handles cloud transcription and Markdown summary requests for one provider.
 struct CloudAIService: Sendable {
     let provider: AIProvider
@@ -73,7 +94,7 @@ struct CloudAIService: Sendable {
             let (bytes, response) = try await performStreamingUpload(
                 fileData: fileData, discard: { $0.task.cancel() }
             ) { request in
-                try await URLSession.shared.bytes(for: request)
+                try await AITransport.session.bytes(for: request)
             }
             if let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode),
                http.mimeType == "text/event-stream" {
@@ -398,7 +419,7 @@ struct CloudAIService: Sendable {
 
     private func send(_ request: URLRequest) async throws -> Data {
         let (data, response) = try await Self.performRequest(provider: provider) {
-            try await URLSession.shared.data(for: request)
+            try await AITransport.session.data(for: request)
         }
         try validate(response: response, data: data)
         return data
@@ -456,7 +477,7 @@ struct CloudAIService: Sendable {
     }
 
     func listModels() async throws -> [String] {
-        let (data, response) = try await URLSession.shared.data(for: modelListRequest())
+        let (data, response) = try await AITransport.session.data(for: modelListRequest())
         try validate(response: response, data: data)
         return try Self.modelIDs(from: data)
     }
@@ -496,10 +517,12 @@ struct CloudAIService: Sendable {
                     context += " (chat/completions · " + configuration.summaryModel + ")"
                 }
             }
+            let key = configuration.apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
+            let safeBody = key.isEmpty ? body : body.replacingOccurrences(of: key, with: "[redacted]")
             throw CloudAIError.http(
                 provider: context,
                 statusCode: httpResponse.statusCode,
-                message: Self.extractMessage(from: body)
+                message: Self.extractMessage(from: safeBody)
             )
         }
     }

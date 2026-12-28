@@ -251,11 +251,11 @@ struct LibraryView: View {
                         && UserDefaults.standard.bool(forKey: RecordingTranscript.preference)
                 }
                 let allowed = await settings.cloudPermissions.authorize {
-                    wantsPreview() ? [settings.audioDestination] : []
+                    wantsPreview() ? [settings.liveAudioDestination] : []
                 }
                 try await recorder.start(at: store.draftURL(for: meetingID)) {
                     guard allowed, wantsPreview(),
-                          settings.cloudPermissions.allows(settings.audioDestination) else { return nil }
+                          settings.cloudPermissions.allows(settings.liveAudioDestination) else { return nil }
                     return settings.transcriptionConfiguration
                 }
                 #if os(iOS)
