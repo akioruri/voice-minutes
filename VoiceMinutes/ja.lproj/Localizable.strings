@@ -1,0 +1,416 @@
+"audio.error.cannotCreateExporter" = "音声の書き出しタスクを作成できませんでした。";
+"audio.error.invalidDuration" = "音声の長さを読み取れませんでした。";
+"audio.error.noAudioTrack" = "選択したファイルに認識可能な音声トラックがありません。";
+"audio.pause" = "一時停止";
+"audio.play" = "再生";
+"audio.controls" = "再生コントロール";
+"audio.progress" = "再生位置";
+"audio.skipBackward" = "15秒戻る";
+"audio.skipForward" = "15秒進む";
+
+"cloud.error.emptySummary" = "議事録の内容が空です。";
+"cloud.error.server" = "サーバーからエラーの詳細が返されませんでした。しばらくしてから再試行してください。";
+"cloud.error.http" = "%@ のリクエストに失敗しました（HTTP %lld）：%@";
+"cloud.error.invalidBaseURL" = "%@ の API URL が正しくありません。";
+"cloud.error.invalidResponse" = "モデルの応答を解析できません：%@";
+"cloud.error.missingAPIKey" = "設定で %@ の API キーを入力してください。";
+"cloud.error.noHTTPResponse" = "HTTP 応答を受信できませんでした。";
+
+"common.cancel" = "キャンセル";
+"common.delete" = "削除";
+"common.done" = "完了";
+"common.export" = "書き出す";
+"common.ok" = "OK";
+"common.retry" = "再試行";
+"common.save" = "保存";
+
+"content.minutes" = "議事録";
+"content.transcriptSRT" = "逐語テキスト";
+"content.notes" = "重点記録";
+
+"error.busy" = "別のタスクを処理中です。しばらくしてから再試行してください。";
+"error.busyRetry" = "別のタスクを処理中です。後でもう一度お試しください。";
+"error.cannotDeleteDuringProcessing" = "処理中は会議を削除できません。";
+"error.cannotDeleteFolderWhileRecording" = "録音中はフォルダを削除できません。";
+"error.cannotEmptyTrashDuringProcessing" = "処理中は「最近削除した項目」を空にできません。";
+"error.configureProviders" = "「モデル」でサービスの URL、モデル名、API キーを確認してください。";
+"error.emptyTranscript" = "タイムスタンプ付きの文字起こしを取得できませんでした。選択したモデルがセグメントのタイムスタンプに対応しているか確認してください。";
+"error.operationFailed" = "操作に失敗しました";
+"error.previousProcessingInterrupted" = "前回の処理が中断されました。再試行してください。";
+"error.recordingInterrupted" = "録音が完了しませんでした。録音中にアプリが終了した可能性があります。";
+"error.openLibrary" = "会議データを開けません：%@";
+"error.saveLibrary" = "会議データを保存できません：%@";
+"error.unknown" = "不明なエラー";
+
+"export.error.cannotCreateContext" = "PDF ページのコンテキストを作成できませんでした。";
+"export.error.cannotCreateOutput" = "PDF 出力を作成できませんでした。";
+"export.error.cannotOpenExporter" = "システムのファイル書き出し画面を開けませんでした。";
+"export.filenameMinutes" = "%@-議事録.%@";
+"export.filenameTranscript" = "%@-文字起こし.%@";
+"export.markdown" = "議事録を書き出す(Markdown)";
+"export.pdf" = "議事録を書き出す(PDF)";
+"export.m4a" = "録音を書き出す (M4A)";
+"export.srt" = "逐語録を書き出す(SRT)";
+
+"folder.deleteAction" = "フォルダを削除";
+"folder.deleteMessage" = "「%@」内の %lld 件の会議は一覧に残ります。";
+"folder.deleteTitle" = "フォルダを削除しますか？";
+"folder.namePlaceholder" = "フォルダ名";
+"folder.new" = "新規フォルダ";
+"folder.rename" = "名前を変更";
+"folder.renameTitle" = "フォルダ名を変更";
+"folder.section" = "フォルダ";
+"folder.uncategorized" = "未分類";
+
+"library.allMinutes" = "すべての議事録";
+"library.navigationTitle" = "議事録";
+"library.recentlyDeleted" = "最近削除した項目";
+
+"list.selectContentDescription" = "サイドバーでフォルダまたは「すべての議事録」を選択してください。";
+"list.selectContentTitle" = "項目を選択";
+"list.noResultsDescription" = "「%@」に一致する会議はありません。";
+"list.noResultsTitle" = "結果がありません";
+"list.searchPrompt" = "会議を検索";
+"list.searchEmpty" = "一致する会議がありません";
+
+"meeting.deletePermanently" = "完全に削除";
+"meeting.deletedDescription" = "左側から別の会議を選択してください。";
+"meeting.deletedTitle" = "会議は削除されました";
+"meeting.emptyDescription" = "録音を読み込むか、新しい録音を開始してください。";
+"meeting.emptyTitle" = "会議はまだありません";
+"menu.importAudio" = "オーディオを読み込む…";
+"menu.startRecording" = "録音を開始";
+"menu.stopRecording" = "録音を停止";
+"meeting.generatedTitle" = "会議 %@";
+"meeting.importAudio" = "音声を読み込む";
+"meeting.importRecording" = "録音を読み込む";
+"meeting.moveToFolder" = "フォルダへ移動";
+"meeting.processing" = "会議を処理中";
+"meeting.processingFailedDescription" = "設定を確認してから再試行してください。";
+"meeting.processingFailedTitle" = "処理に失敗しました";
+"meeting.restore" = "復元";
+"meeting.rename" = "名前を変更";
+"meeting.renamePlaceholder" = "会議名";
+"meeting.renameTitle" = "会議名を変更";
+"meeting.select.description" = "一覧から会議を選ぶと、議事録、文字起こし、要点を確認できます。";
+"meeting.select.title" = "会議を選択";
+"meeting.showContent" = "表示内容";
+"meeting.showMinutes" = "議事録を表示";
+"meeting.showSRT" = "SRT を表示";
+"meeting.tasks" = "会議";
+"meeting.transcriptEmptyDescription" = "転写が完了すると、ここに行ごとの文字稿が表示されます。";
+"meeting.transcriptEmptyTitle" = "文字稿はありません";
+
+"notes.placeholder" = "要点・決定・タスクをメモできます。録音を停止すると、文字稿と一緒にモデルへ送信され、議事録に反映されます。";
+
+"progress.chunks" = "%lld/%lld 区間を書き起こしました";
+"progress.completed" = "完了";
+"progress.generatingMinutes" = "議事録を生成中";
+"progress.localTranscription" = "Apple オンデバイスモデルで文字起こし中";
+"progress.prepareAudio" = "音声を準備中";
+
+"provider.openAICompatible" = "カスタム OpenAI 互換";
+
+"recording.error.cannotStart" = "録音を開始できませんでした。";
+"recording.error.permissionDenied" = "マイクへのアクセスが許可されていません。システム設定で録音を許可してください。";
+"recording.inProgress" = "録音中";
+"recording.start" = "録音を開始";
+"recording.stop" = "録音を停止";
+"recording.stopAndProcess" = "停止して処理";
+
+"settings.action" = "設定";
+"settings.apiKey" = "API キー";
+"settings.apiURL" = "API URL";
+"settings.checkAndDownloadLocalModel" = "オンデバイスモデルを確認してダウンロード";
+"settings.checkingAppleSpeechResources" = "Apple の音声リソースを確認中";
+"settings.downloadingLocalModel" = "オンデバイスモデルをダウンロード中";
+"settings.enterRecognitionLanguage" = "先に認識言語コードを入力してください。";
+"settings.error.cannotSave" = "設定を保存できません";
+"settings.error.emptyBaseURL" = "%@ の API URL を入力してください。";
+"settings.error.emptyLocalLocale" = "Apple オンデバイス認識の言語を入力してください。";
+"settings.error.emptyModel" = "%@ のモデル名を入力してください。";
+"settings.error.emptyPrompt" = "議事録プロンプトを入力してください。";
+"settings.error.keychain" = "API キーを保存できません（Keychain ステータス：%lld）。";
+"settings.interfaceLanguage" = "表示言語";
+"settings.interfaceLanguageFooter" = "アプリの表示と日付形式に適用されます。";
+"settings.interfaceSection" = "言語";
+"settings.localModelReady" = "オンデバイス認識モデルの準備ができました。";
+"settings.localRecognitionDescription" = "初回使用時に Apple の音声リソースをダウンロードします。音声はオンデバイスで処理されますが、議事録の生成にはクラウドモデルが必要です。";
+"settings.meetingMinutes" = "議事録";
+"settings.miniMaxDescription" = "MiniMax は 1 回のリクエストで最大 500 秒の音声を受け付けます。アプリは約 8 分ごとに分割し、最大 2 セグメントを並列送信します。";
+"settings.navigationTitle" = "Voice Minutes 設定";
+"settings.promptSection" = "議事録プロンプト";
+"settings.provider" = "プロバイダ";
+"settings.providerNote" = "同じプロバイダのモデルは API の URL とキーを共有します。キーはこのデバイスのキーチェーンにのみ保存されます。";
+"settings.recognitionLanguage" = "認識言語";
+"settings.language.chinese" = "中国語";
+"settings.language.english" = "英語";
+"settings.language.japanese" = "日本語";
+"settings.language.choose" = "言語を選択";
+"settings.restoreDefaultPrompt" = "デフォルトのプロンプトに戻す";
+"settings.segmentDescription" = "SRT のタイムスタンプにはセグメント単位の結果が必要です。OpenAI はデフォルトで whisper-1 を使用します。";
+"settings.summaryModel" = "議事録モデル";
+"settings.transcriptionModel" = "文字起こしモデル";
+"settings.useAppleLocalTranscription" = "Apple オンデバイス認識を使用";
+"settings.voiceRecognition" = "音声認識";
+
+"speech.error.analysisFailed" = "Apple オンデバイス認識に失敗しました：%@";
+"speech.error.audioFileUnavailable" = "オンデバイス認識でこの音声を読み取れません：%@";
+"speech.error.emptyTranscript" = "Apple オンデバイス認識から有効なテキストが返されませんでした。";
+"speech.error.modelUnavailable" = "Apple オンデバイス音声モデルをダウンロードできませんでした：%@。接続を確認して再試行するか、クラウドプロバイダーに切り替えてください。";
+"speech.error.simulatorUnsupported" = "iOS シミュレータでは Apple オンデバイス音声モデルを使用できません。実機を使用するか、オンデバイス認識をオフにしてクラウドプロバイダーを選択してください。";
+"speech.error.unsupportedDevice" = "このデバイスは Apple SpeechTranscriber のオンデバイス認識に対応していません。";
+"speech.error.unsupportedLocale" = "Apple オンデバイス認識は %@ にまだ対応していません。zh-CN を試すか、クラウドプロバイダーを使用してください。";
+
+"status.completed" = "完了";
+"status.failed" = "失敗";
+"status.pending" = "待機中";
+"status.processing" = "処理中";
+
+"trash.emptyAction" = "空にする";
+"trash.emptyConfirmMessage" = "「最近削除した項目」内のすべての会議が完全に削除され、元に戻せません。";
+"trash.emptyConfirmTitle" = "「最近削除した項目」を空にしますか？";
+"trash.emptyDescription" = "削除した会議は一時的にここに保持されます。";
+"trash.emptyTitle" = "最近削除した項目は空です";
+
+"sync.audio" = "このデバイスの録音をアップロード";
+"sync.optimize" = "30 日間未使用で固定していないダウンロードを削除";
+"sync.pin" = "オフラインで保持";
+"sync.unpin" = "オフライン保持を解除";
+"sync.failures" = "エラーのあるレコード（今すぐ同期で再試行）";
+"sync.autoDownload" = "録音を自動ダウンロード";
+"sync.removeDownload" = "ダウンロードを削除";
+"sync.now" = "今すぐ同期";
+"sync.queue" = "同期待ちのデータ %d · 録音 %d · エラー %d";
+"sync.audioConflict" = "ローカル録音と iCloud のコピーが一致しません。アップロードを一時停止し、両方を保持しました。";
+"sync.unconfirmedDeletion" = "iCloud の完全削除を確認できませんでした。端末のデータを保持し、この項目のアップロードを一時停止しました。";
+"sync.accountMismatch" = "このライブラリは別の iCloud アカウントに属しています。録音と処理が終わると自動的に再試行します。";
+"sync.audio.notSynced" = "このデバイスには録音がありません。録音したデバイスで「このデバイスの録音をアップロード」をオンにするか、そのデバイスで再生してください。";
+"sync.enable" = "iCloud で同期";
+"sync.error.network" = "ネットワークに接続できません。オンラインに戻ると自動的に同期されます。";
+"sync.error.purged" = "iCloud データがリセットされました。同期をオフにしてから再度オンにし、ライブラリを再アップロードしてください。";
+"sync.error.quota" = "iCloud のストレージがいっぱいです。空き容量を確保すると同期を続行できます。";
+"sync.footer" = "同じ iCloud アカウントで、アップロード済みのフォルダ、議事録、文字起こし、メモを復元できます。録音は必要に応じてダウンロードします。削除前に、同期待ちやエラー、このデバイスにしかない録音がないか確認してください。設定と API キーはこのデバイスに保存されます。";
+"sync.restore" = "iCloud 同期を有効にして復元";
+"sync.restoreHint" = "同じ iCloud アカウントでアップロード済みの会議を復元できます。";
+"sync.restoreProgress" = "iCloud の会議を確認中…";
+"sync.status.metadataOnly" = "テキスト同期済み・録音未送信";
+"sync.pausedAudio" = "アップロードを確認できていない録音が %d 件あります。このデバイスにしかない録音は再インストール後に iCloud から復元できません。";
+"sync.waitingForProcessing" = "このデバイスで会議を処理中です。完了すると他のデバイスの変更が自動的に反映されます。";
+"sync.editChanged" = "ほかの場所で更新されました。入力を続けると両方の内容を保存し、編集を終えると更新内容を表示します。";
+"sync.downloadAndKeep" = "録音をダウンロードしてオフラインで保持";
+"sync.audioNotOnDevice" = "録音はこのデバイスにありません";
+"sync.keptOffline" = "録音をオフラインで保持中";
+"sync.offlineChanges" = "未同期の変更があります。アンインストール前に同期するか、別途バックアップしてください。";
+"sync.accountOffline" = "オフラインでの編集はこのデバイスに保存されます。連携済みのライブラリは元のアカウントでのみ同期されます。";
+"sync.status.unfinished" = "未同期の録音の下書きがあります";
+"sync.status.preparing" = "録音または処理の完了待ち";
+"sync.status.pending" = "未同期の変更があります";
+"sync.interruptedDraft" = "中断した録音の下書きとメモはこのデバイスにのみ保存されています。アンインストールする前に、該当する会議を開いて再試行するか、別途バックアップしてください。";
+"sync.lastSync" = "最終同期：%@";
+"sync.status.disabled" = "同期はオフ";
+"sync.status.error" = "同期エラー";
+"sync.status.noAccount" = "iCloud にサインインすると同期できます";
+"sync.status.synced" = "同期済み";
+"sync.status.syncing" = "同期中…";
+"sync.status.unavailable" = "iCloud 同期は利用できません";
+"sync.title" = "iCloud 同期";
+
+"analysis.action" = "AIに聞く";
+"analysis.regenerate" = "再解析";
+"analysis.running" = "解析中…";
+
+"mark.convert" = "重点に変換";
+"mark.delete" = "マークを削除";
+"mark.emptyLabel" = "マーク";
+"mark.labelPlaceholder" = "ラベル（任意）";
+"mark.section" = "タイムマーク";
+
+"notes.more" = "その他の操作";
+"notes.block.add" = "重点を追加";
+"notes.block.delete" = "削除";
+"notes.block.deleteMessage" = "内容と解析が削除されます。";
+"notes.block.deleteTitle" = "この重点を削除しますか？";
+"notes.block.placeholder" = "要点やAIへの質問を入力…";
+
+"recording.addNote" = "重点を記録";
+"recording.mark" = "マーク";
+
+"regen.full" = "文字起こし＋要約を再生成";
+"regen.needAudio" = "再文字起こしには録音ファイルが必要です。";
+"regen.summarizeOnly" = "要約のみ再生成";
+"regen.title" = "再生成";
+
+"analysis.markAction" = "要約";
+"analysis.markRegenerate" = "再要約";
+
+"settings.analysisPromptFooter" = "解析は要約モデルを使用します。タイムマークはその時点前後の文字起こしに基づいて要約されます。";
+"settings.autoAnalyzeMarks" = "タイムマークを自動要約";
+"settings.keyPointPromptSection" = "重点解析プロンプト";
+"settings.markPromptSection" = "タイムマーク要約";
+"settings.restoreDefaultKeyPointPrompt" = "デフォルトプロンプトに戻す";
+"settings.restoreDefaultMarkPrompt" = "デフォルトプロンプトに戻す";
+
+"analysis.generatedLabel" = "AI 分析";
+
+"prompt.builtin.minutes" = "
+あなたはプロの議事録アシスタントです。提供された文字起こしのみに厳密に基づいて議事録を作成し、文字起こしにない事実を補わないでください。
+
+Markdown で出力し、次のセクションを含めてください：
+# 議事録
+## 会議概要
+## 論点
+## 結論と決定事項
+## ToDo
+## リスクと未確認事項
+
+ToDo は Markdown の表にし、タスク・担当者・期限を含めてください。文字起こしにない項目は「未明確」と記入してください。
+重複情報を統合し、重要な数字・固有名詞・異なる意見を保持してください。
+";
+"prompt.builtin.keyPoint" = "あなたは会議要約アシスタントです。会議の文字起こしに基づいて重点内容を要約・解析してください。";
+"prompt.builtin.mark" = "
+あなたは会議要約アシスタントです。会議の文字起こしに基づき、指定された時点前後の討論内容を要約・解析してください：
+その時点の前後で何が議論され、どんな重要な結論に至り、どんな ToDo があるかを説明してください。
+文字起こしにある事実のみを使用し、捏造しないでください。Markdown で出力してください。
+";
+
+"folder.promptMenu" = "議事録プロンプト";
+"folder.useGlobalPrompt" = "グローバルデフォルトを使用";
+
+"settings.addPrompt" = "新規プロンプト";
+"settings.aiDescriptionPlaceholder" = "希望するスタイルや重点を記述…";
+"settings.aiGeneratePrompt" = "AI で生成";
+"settings.aiGenerating" = "生成中…";
+"settings.aiPromptName" = "AI 生成";
+"settings.builtinDefault" = "組み込みデフォルト";
+"settings.customPromptName" = "カスタムプロンプト";
+"settings.globalDefaultPrompt" = "グローバルデフォルト";
+"settings.promptLibrary" = "プロンプトライブラリ";
+"settings.promptName" = "名前";
+"settings.untitledPrompt" = "無題のプロンプト";
+
+"settings.aiGenerateFooter" = "生成すると、現在のプロンプトの名前と内容が置き換わります。";
+"settings.aiGenerateSuccess" = "新しいプロンプトを生成して選択しました。上で編集できます。";
+"settings.aiNeedsSummary" = "先に「モデル」で要約モデルと API キーを設定してください。";
+
+"settings.promptNameFooter" = "名前が重複すると自動的に番号が付きます。";
+"settings.promptsTitle" = "プロンプト";
+
+"settings.generalTitle" = "一般";
+
+"settings.analysisPromptsTitle" = "解析プロンプト";
+"settings.promptMissing" = "プロンプトが見つかりません";
+"settings.setAsGlobalDefault" = "グローバルデフォルトに設定";
+
+"settings.analysis.notes" = "重点解析";
+"settings.analysis.marks" = "タイムマーク";
+"settings.analysisTitle" = "解析";
+"settings.modelsTitle" = "モデル";
+
+"audio.invalidPosition" = "この文は録音の範囲外です。";
+
+"audio.playbackFailed" = "録音を再生できません。";
+
+"audio.invalidFile" = "音声ファイルを読み込めません。";
+
+"audio.downloadingSource" = "録音をダウンロード中…";
+
+"audio.retryDownload" = "ダウンロードを再試行";
+"settings.local" = "オンデバイス";
+"settings.cloud" = "クラウド";
+"settings.mode" = "認識方法";
+"settings.diagnostics" = "同期の診断";
+"settings.incomplete" = "設定未完了";
+"settings.configured" = "入力済み";
+"settings.promptBody" = "プロンプトの内容";
+"settings.customModel" = "カスタムモデル…";
+"settings.distinguishSpeakers" = "話者を区別";
+"settings.speakerLocal" = "このアプリのオンデバイス文字起こしでは話者を区別できません。";
+"settings.liveTranscript" = "録音中に文字起こしを表示";
+"settings.liveTranscriptHint" = "次回の録音からマイク音声を設定済みの OpenAI 接続先に送信し、gpt-live-transcribe でプレビューします。録音後も選択したモデルで全文を文字起こしします。それぞれに料金が発生する場合があります。";
+"recording.liveConnecting" = "リアルタイム文字起こしに接続中…";
+"recording.live" = "リアルタイム文字起こしのプレビュー";
+"recording.liveFailed" = "リアルタイム文字起こしを利用できません。音声は端末に保存されます。";
+"settings.streamingTranscript" = "OpenAI の GPT 文字起こしモデルでは、録音終了後に処理中の文字起こしを確認できます。Whisper では処理完了後に全文が表示されます。";
+"settings.speakerModelHint" = "話者を区別するには gpt-4o-transcribe-diarize を選択してください。";
+"settings.speakerMiniMax" = "MiniMax のタイムスタンプには話者情報が含まれます。オフの場合は保存前に削除します。";
+"settings.speakerChunks" = "新しい文字起こしに適用されます。長い録音では分割ごとに話者番号が変わることがあります。";
+"settings.estimatedTimes" = "このモードでは文の長さから再生位置を推定します。";
+"content.tab.minutes" = "議事録";
+"content.tab.transcript" = "文字起こし";
+"content.tab.notes" = "要点";
+"recording.checkStatus" = "アプリで録音状態を確認";
+"recording.confirmStop" = "停止を確定";
+
+"queue.position" = "待機中 · %d 番目";
+"queue.counts" = "取り込み中 %d 件 · 待機中 %d 件";
+
+"speaker.rename" = "話者名を変更";
+"sync.restoringMeeting" = "「%@」を復元中…";
+"meeting.retryMinutes" = "議事録の生成のみ再試行";
+
+"trash.purgeTitle" = "「%@」を完全に削除しますか？";
+"trash.purgeMessage" = "録音、文字起こし、議事録、要点が完全に削除されます。この操作は取り消せません。";
+"audio.follow" = "再生位置に戻る";
+"audio.playFromHere" = "ここから録音を再生します。";
+"content.picker" = "会議の内容";
+"menu.meeting" = "会議";
+"settings.openModels" = "モデル設定を開く";
+"minutes.aiNotice" = "AI が生成した議事録です。重要な内容をご確認ください。";
+"consent.title" = "クラウド AI の使用を許可しますか？";
+"consent.audio" = "文字起こしのために録音を %@ に送信します。";
+"consent.meetingText" = "議事録の作成や要点の分析に必要な文字起こし、メモ、マーク、プロンプトを %@ に送信します。";
+"consent.prompt" = "プロンプトの生成時に、説明と元のプロンプトを %@ に送信します。";
+"consent.local" = "録音はこのデバイスで文字起こしされます。";
+"consent.allow" = "許可";
+"consent.declined" = "クラウド処理をキャンセルしました。録音は保存されています。再試行すると許可を確認できます。";
+"consent.settings" = "クラウド AI とプライバシー";
+"consent.reset" = "クラウド AI の許可をリセット";
+"consent.remember" = "データは各サービスのプライバシーポリシーに従って処理されます。許可はこのデバイスに保存され、「設定 › モデル」でリセットできます。";
+"meeting.errorDetails" = "エラーの詳細を表示";
+
+"settings.selectModel" = "モデルを選択";
+"settings.noModels" = "プロバイダからモデルが返されませんでした。";
+"list.clearSearch" = "検索をクリア";
+"recording.return" = "録音に戻る";
+"meeting.more" = "その他の操作";
+"settings.recordingStorage" = "このデバイスの録音";
+"transcript.copy" = "テキストをコピー";
+"meeting.info" = "会議の情報";
+"audio.recordingActive" = "録音中は再生できません。";
+"transcript.find" = "文字起こしとマークを検索";
+"transcript.prompt" = "本文、話者、マークを検索";
+"transcript.anchors" = "マークとメモ";
+"notes.atPlayback" = "再生位置にメモを追加";
+"notes.atSentence" = "この発言にメモを追加";
+"notes.reviewHint" = "要点や AI への質問を入力できます。";
+"minutes.empty" = "議事録はまだありません";
+"queue.automatic" = "順番になると自動的に処理を開始します。";
+"progress.preview" = "文字起こしのプレビュー";
+"transcript.approximate" = "約 %@";
+"recording.interrupted" = "録音が中断されました。録音済みの音声を確認し、続けるには新しい録音を開始してください。";
+"recording.marksCount" = "マーク %lld 件";
+"settings.invalidServiceURL" = "認証情報、クエリ、フラグメントを含まない HTTP または HTTPS のベース URL を入力してください。";
+
+"settings.key.add" = "追加";
+"settings.key.edit" = "編集";
+"settings.effort" = "推論の深さ";
+"settings.effort.automatic" = "既定";
+"settings.effort.none" = "オフ";
+"settings.effort.minimal" = "最小";
+"settings.effort.low" = "低";
+"settings.effort.medium" = "中";
+"settings.effort.high" = "高";
+"settings.effort.xhigh" = "非常に高い";
+"settings.effort.max" = "最大";
+"settings.effort.unavailable" = "変更不可";
+"settings.effort.hint" = "議事録、要点分析、プロンプトの編集に適用されます。推論が深いほど、通常は時間とトークンを多く消費します。";
+"settings.effort.compatible" = "サービスが対応する reasoning_effort を選択してください。「モデルの既定値」では送信しません。";
+"settings.modelHelp" = "説明を表示";
+"settings.restoreAddress" = "既定のURLに戻す";
+"settings.effort.short" = "推論";
+"settings.downloadModel" = "ダウンロード";
+"settings.modelReady" = "準備完了";
+"settings.searchModels" = "モデルを検索または入力";
+"settings.refreshModels" = "モデル一覧を更新";
+"settings.useModel" = "「%@」を使用";

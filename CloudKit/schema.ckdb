@@ -1,0 +1,66 @@
+DEFINE SCHEMA
+    RECORD TYPE Prompt (
+        name ENCRYPTED STRING,
+        content ENCRYPTED STRING,
+        position INT64,
+        createdAt TIMESTAMP,
+        updatedAt TIMESTAMP
+    );
+
+    RECORD TYPE Folder (
+        name ENCRYPTED STRING,
+        prompt REFERENCE,
+        createdAt TIMESTAMP,
+        updatedAt TIMESTAMP,
+        deletedAt TIMESTAMP
+    );
+
+    RECORD TYPE Meeting (
+        folder REFERENCE,
+        title ENCRYPTED STRING,
+        duration DOUBLE,
+        createdAt TIMESTAMP,
+        updatedAt TIMESTAMP,
+        deletedAt TIMESTAMP
+    );
+
+    RECORD TYPE Recording (
+        meetingID STRING,
+        duration DOUBLE,
+        fileSize INT64,
+        sha256 STRING,
+        asset ASSET,
+        createdAt TIMESTAMP
+    );
+
+    RECORD TYPE Minutes (
+        meeting REFERENCE,
+        markdown ENCRYPTED STRING,
+        createdAt TIMESTAMP,
+        updatedAt TIMESTAMP
+    );
+
+    RECORD TYPE Annotation (
+        meeting REFERENCE,
+        content ENCRYPTED STRING,
+        aiContent ENCRYPTED STRING,
+        timestamp DOUBLE,
+        position INT64,
+        createdAt TIMESTAMP,
+        updatedAt TIMESTAMP
+    );
+
+    RECORD TYPE Speaker (
+        meeting REFERENCE,
+        sourceLabel ENCRYPTED STRING,
+        displayName ENCRYPTED STRING
+    );
+
+    RECORD TYPE Sentence (
+        meeting REFERENCE,
+        speaker REFERENCE,
+        position INT64,
+        startTime DOUBLE,
+        endTime DOUBLE,
+        text ENCRYPTED STRING
+    );

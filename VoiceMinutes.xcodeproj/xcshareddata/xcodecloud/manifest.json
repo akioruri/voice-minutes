@@ -1,0 +1,13 @@
+{
+  "id" : "835108ae-2886-4d67-9d95-4f6269f5a6bd",
+  "targets" : [
+    {
+      "id" : "4013f8f7-8183-4dee-ad8e-c87a62dadcae",
+      "name" : "VoiceMinutes"
+    },
+    {
+      "id" : "4013f8f7-8183-4dee-ad8e-c87a62dadcae",
+      "name" : "voice-minutes"
+    }
+  ]
+}

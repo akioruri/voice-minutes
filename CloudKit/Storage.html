@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>语音纪要 · 数据结构</title>
+<style>
+body{font:16px/1.6 system-ui;color:#163450;max-width:1440px;margin:3vw auto;padding:0 3vw}
+a{color:#125d95}img{display:block;width:100%;border:1px solid #d7e0ea;border-radius:14px}
+h2{margin-top:2em}nav a{margin-right:1.6em}small{color:#51677a}
+</style>
+<main>
+<small>VOICE MINUTES　 /　 DEVELOPMENT + PRODUCTION</small>
+<h1>语音纪要 · 数据结构</h1>
+<p>SQLite 与 CloudKit 共享 8 种实体。每场会议保留当前逐字稿与一份纪要，每条标注保留最新 AI 回复。点击图片查看原图。</p>
+<nav><a href="#local">SQLite</a><a href="schema.ckdb">云端架构</a><a href="SQLite-schema.sql">本地建表脚本</a><a href="../SYNC.md">同步说明</a></nav>
+<h2>CloudKit · 2 个自定义区域</h2>
+<p>同区使用 Reference，跨区使用 UUID。用户文本字段采用加密字符串，录音由 CKAsset 托管。</p>
+<a href="CloudKit-ER.svg"><img src="CloudKit-ER.svg" alt="CloudKit 业务实体和区域"></a>
+<h2 id="local">SQLite · 8 张业务表与 11 张辅助表</h2>
+<p>辅助表用于本机任务、录音缓存、全文检索和同步恢复。音频文件独立保存。</p>
+<a href="SQLite-ER.svg"><img src="SQLite-ER.svg" alt="SQLite 所有业务表、外键与本地辅助表"></a>
+</main></html>

@@ -1,0 +1,416 @@
+"audio.error.cannotCreateExporter" = "Couldn't create the audio export task.";
+"audio.error.invalidDuration" = "Couldn't read the audio duration.";
+"audio.error.noAudioTrack" = "The selected file has no recognizable audio track.";
+"audio.pause" = "Pause";
+"audio.play" = "Play";
+"audio.controls" = "Playback controls";
+"audio.progress" = "Playback position";
+"audio.skipBackward" = "Skip back 15 seconds";
+"audio.skipForward" = "Skip forward 15 seconds";
+
+"cloud.error.emptySummary" = "The meeting minutes were empty.";
+"cloud.error.server" = "The server returned no error details. Please try again later.";
+"cloud.error.http" = "%@ request failed (HTTP %lld): %@";
+"cloud.error.invalidBaseURL" = "The %@ API URL is invalid.";
+"cloud.error.invalidResponse" = "Couldn't parse the model response: %@";
+"cloud.error.missingAPIKey" = "Enter an API key for %@ in Settings first.";
+"cloud.error.noHTTPResponse" = "No HTTP response was received.";
+
+"common.cancel" = "Cancel";
+"common.delete" = "Delete";
+"common.done" = "Done";
+"common.export" = "Export";
+"common.ok" = "OK";
+"common.retry" = "Retry";
+"common.save" = "Save";
+
+"content.minutes" = "Meeting Minutes";
+"content.transcriptSRT" = "Verbatim Transcript";
+"content.notes" = "Key Notes";
+
+"error.busy" = "Another task is already being processed. Please try again later.";
+"error.busyRetry" = "Another task is already being processed. Please retry later.";
+"error.cannotDeleteDuringProcessing" = "Meetings can't be deleted while processing.";
+"error.cannotDeleteFolderWhileRecording" = "Folders can't be deleted while recording.";
+"error.cannotEmptyTrashDuringProcessing" = "Recently Deleted can't be emptied while processing.";
+"error.configureProviders" = "Check the service address, model name, and API key in Models.";
+"error.emptyTranscript" = "The model returned no usable timestamped transcript. Make sure the selected transcription model supports segment timestamps.";
+"error.operationFailed" = "Operation Failed";
+"error.previousProcessingInterrupted" = "The previous processing task was interrupted. Please retry.";
+"error.recordingInterrupted" = "The recording did not finish. The app may have quit while recording.";
+"error.openLibrary" = "Couldn't open meeting data: %@";
+"error.saveLibrary" = "Couldn't save meeting data: %@";
+"error.unknown" = "Unknown Error";
+
+"export.error.cannotCreateContext" = "Couldn't create the PDF page context.";
+"export.error.cannotCreateOutput" = "Couldn't create the PDF output.";
+"export.error.cannotOpenExporter" = "Couldn't open the system file exporter.";
+"export.filenameMinutes" = "%@-Minutes.%@";
+"export.filenameTranscript" = "%@-Transcript.%@";
+"export.markdown" = "Export Minutes (Markdown)";
+"export.pdf" = "Export Minutes (PDF)";
+"export.m4a" = "Export Audio (M4A)";
+"export.srt" = "Export Transcript (SRT)";
+
+"folder.deleteAction" = "Delete Folder";
+"folder.deleteMessage" = "“%@” contains %lld meetings. They’ll stay in All Minutes.";
+"folder.deleteTitle" = "Delete Folder?";
+"folder.namePlaceholder" = "Folder Name";
+"folder.new" = "New Folder";
+"folder.rename" = "Rename";
+"folder.renameTitle" = "Rename Folder";
+"folder.section" = "Folders";
+"folder.uncategorized" = "Uncategorized";
+
+"library.allMinutes" = "All Minutes";
+"library.navigationTitle" = "Minutes";
+"library.recentlyDeleted" = "Recently Deleted";
+
+"list.selectContentDescription" = "Choose a folder or All Minutes in the sidebar.";
+"list.selectContentTitle" = "Select Content";
+"list.noResultsDescription" = "No meetings match “%@”.";
+"list.noResultsTitle" = "No Results";
+"list.searchPrompt" = "Search Meetings";
+"list.searchEmpty" = "No matching meetings";
+
+"meeting.deletePermanently" = "Delete Permanently";
+"meeting.deletedDescription" = "Choose another meeting from the left.";
+"meeting.deletedTitle" = "Meeting Deleted";
+"meeting.emptyDescription" = "Import a recording or start a new one.";
+"meeting.emptyTitle" = "No Meetings Yet";
+"menu.importAudio" = "Import Audio…";
+"menu.startRecording" = "Start Recording";
+"menu.stopRecording" = "Stop Recording";
+"meeting.generatedTitle" = "Meeting %@";
+"meeting.importAudio" = "Import Audio";
+"meeting.importRecording" = "Import Recording";
+"meeting.moveToFolder" = "Move to Folder";
+"meeting.processing" = "Processing Meeting";
+"meeting.processingFailedDescription" = "Check Settings, then retry.";
+"meeting.processingFailedTitle" = "Processing Failed";
+"meeting.restore" = "Restore";
+"meeting.rename" = "Rename";
+"meeting.renamePlaceholder" = "Meeting Title";
+"meeting.renameTitle" = "Rename Meeting";
+"meeting.select.description" = "Choose a meeting from the list to see its minutes, transcript, and notes.";
+"meeting.select.title" = "Select a Meeting";
+"meeting.showContent" = "Show Content";
+"meeting.showMinutes" = "Show Meeting Minutes";
+"meeting.showSRT" = "Show SRT";
+"meeting.tasks" = "Meetings";
+"meeting.transcriptEmptyDescription" = "The line-by-line transcript appears here once transcription finishes.";
+"meeting.transcriptEmptyTitle" = "No Transcript";
+
+"notes.placeholder" = "Jot down key points, decisions, and to-dos. When the recording stops they are sent to the model together with the transcript to generate the minutes.";
+
+"progress.chunks" = "Transcribed %lld of %lld segments";
+"progress.completed" = "Completed";
+"progress.generatingMinutes" = "Generating meeting minutes";
+"progress.localTranscription" = "Transcribing with Apple on-device models";
+"progress.prepareAudio" = "Preparing audio";
+
+"provider.openAICompatible" = "Custom OpenAI-Compatible";
+
+"recording.error.cannotStart" = "Couldn't start recording.";
+"recording.error.permissionDenied" = "Microphone access is denied. Allow recording in System Settings.";
+"recording.inProgress" = "Recording";
+"recording.start" = "Start Recording";
+"recording.stop" = "Stop Recording";
+"recording.stopAndProcess" = "Stop and Process";
+
+"settings.action" = "Settings";
+"settings.apiKey" = "API Key";
+"settings.apiURL" = "API URL";
+"settings.checkAndDownloadLocalModel" = "Check and Download On-Device Model";
+"settings.checkingAppleSpeechResources" = "Checking Apple speech resources";
+"settings.downloadingLocalModel" = "Downloading on-device model";
+"settings.enterRecognitionLanguage" = "Enter a recognition language code first.";
+"settings.error.cannotSave" = "Couldn't Save Settings";
+"settings.error.emptyBaseURL" = "The API URL for %@ can't be empty.";
+"settings.error.emptyLocalLocale" = "The Apple on-device recognition language can't be empty.";
+"settings.error.emptyModel" = "The model name for %@ can't be empty.";
+"settings.error.emptyPrompt" = "The meeting minutes prompt can't be empty.";
+"settings.error.keychain" = "Couldn't save the API key (Keychain status: %lld).";
+"settings.interfaceLanguage" = "Interface Language";
+"settings.interfaceLanguageFooter" = "Applied to the app interface and date formatting.";
+"settings.interfaceSection" = "Language";
+"settings.localModelReady" = "The on-device recognition model is ready.";
+"settings.localRecognitionDescription" = "Apple speech resources are downloaded on first use. Audio stays on-device for transcription, but meeting minutes still require a cloud model.";
+"settings.meetingMinutes" = "Meeting Minutes";
+"settings.miniMaxDescription" = "MiniMax accepts up to 500 seconds of audio per request. The app splits recordings into approximately 8-minute segments and sends up to 2 at a time.";
+"settings.navigationTitle" = "Voice Minutes Settings";
+"settings.promptSection" = "Meeting Minutes Prompt";
+"settings.provider" = "Provider";
+"settings.providerNote" = "Models from the same provider share an API URL and key. Keys stay in this device’s keychain.";
+"settings.recognitionLanguage" = "Recognition Language";
+"settings.language.chinese" = "Chinese";
+"settings.language.english" = "English";
+"settings.language.japanese" = "Japanese";
+"settings.language.choose" = "Select language";
+"settings.restoreDefaultPrompt" = "Restore Default Prompt";
+"settings.segmentDescription" = "SRT timestamps require segment-level results. OpenAI uses whisper-1 by default.";
+"settings.summaryModel" = "Minutes Model";
+"settings.transcriptionModel" = "Transcription Model";
+"settings.useAppleLocalTranscription" = "Use Apple On-Device Recognition";
+"settings.voiceRecognition" = "Speech Recognition";
+
+"speech.error.analysisFailed" = "Apple on-device recognition failed: %@";
+"speech.error.audioFileUnavailable" = "On-device recognition couldn't read this audio: %@";
+"speech.error.emptyTranscript" = "Apple on-device recognition returned no usable text.";
+"speech.error.modelUnavailable" = "Couldn't download the Apple on-device speech model: %@. Check your connection and retry, or switch to a cloud provider.";
+"speech.error.simulatorUnsupported" = "Apple on-device speech models aren't supported in the iOS Simulator. Use a physical device, or turn off on-device recognition and choose a cloud provider.";
+"speech.error.unsupportedDevice" = "This device doesn't support Apple SpeechTranscriber on-device recognition.";
+"speech.error.unsupportedLocale" = "Apple on-device recognition doesn't support %@ yet. Try zh-CN or use a cloud provider.";
+
+"status.completed" = "Completed";
+"status.failed" = "Failed";
+"status.pending" = "Pending";
+"status.processing" = "Processing";
+
+"trash.emptyAction" = "Empty";
+"trash.emptyConfirmMessage" = "Every meeting in Recently Deleted will be permanently deleted. This can’t be undone.";
+"trash.emptyConfirmTitle" = "Empty Recently Deleted?";
+"trash.emptyDescription" = "Deleted meetings are kept here temporarily.";
+"trash.emptyTitle" = "Recently Deleted Is Empty";
+
+"sync.audio" = "Upload Recordings from This Device";
+"sync.optimize" = "Remove unpinned downloads unused for 30 days";
+"sync.pin" = "Keep Offline";
+"sync.unpin" = "Stop Keeping Offline";
+"sync.failures" = "Failed records (Sync Now to retry)";
+"sync.autoDownload" = "Automatically Download Recordings";
+"sync.removeDownload" = "Remove Download";
+"sync.now" = "Sync Now";
+"sync.queue" = "Pending data records %d · Recordings %d · Failed records %d";
+"sync.audioConflict" = "The local recording differs from the iCloud copy. Upload paused and both copies were retained.";
+"sync.unconfirmedDeletion" = "iCloud could not confirm permanent deletion. Local data was kept and uploads for this item are paused.";
+"sync.accountMismatch" = "This library belongs to another iCloud account. The app will retry when recording and processing finish.";
+"sync.audio.notSynced" = "This recording isn't on this device. Turn on Upload Recordings from This Device on the device that recorded it, or play it there.";
+"sync.enable" = "Sync with iCloud";
+"sync.error.network" = "Network unavailable. Changes will sync when you're back online.";
+"sync.error.purged" = "The iCloud data was reset. Turn sync off and on again to re-upload this library.";
+"sync.error.quota" = "iCloud storage is full. Free up space to keep syncing.";
+"sync.footer" = "Sign in with the same iCloud account to restore uploaded folders, minutes, transcripts, and notes. Recordings download on demand. Before uninstalling, check for pending changes, sync issues, and recordings stored only on this device. Settings and API keys stay on this device.";
+"sync.restore" = "Sync and Restore from iCloud";
+"sync.restoreHint" = "Use the same iCloud account to restore uploaded meetings.";
+"sync.restoreProgress" = "Checking iCloud for meetings…";
+"sync.status.metadataOnly" = "Text synced, audio pending";
+"sync.pausedAudio" = "Recordings without a confirmed upload: %d. Recordings stored only on this device can’t be restored from iCloud after reinstalling.";
+"sync.waitingForProcessing" = "This meeting is being processed on this device. Changes from other devices will merge automatically when it finishes.";
+"sync.editChanged" = "This text changed elsewhere. Keep typing to save both versions, or leave the field to see the update.";
+"sync.downloadAndKeep" = "Download and Keep Recording Offline";
+"sync.audioNotOnDevice" = "Recording not on this device";
+"sync.keptOffline" = "Recording kept offline";
+"sync.offlineChanges" = "This device has unsynced changes. Sync or back them up before uninstalling.";
+"sync.accountOffline" = "Offline edits stay on this device. A linked library syncs only with its original account.";
+"sync.status.unfinished" = "Recording draft on this device";
+"sync.status.preparing" = "Waiting for recording or processing to finish";
+"sync.status.pending" = "Changes waiting to sync";
+"sync.interruptedDraft" = "Interrupted recordings and their notes are only on this device. Open the affected meetings and retry or back them up before uninstalling.";
+"sync.lastSync" = "Last synced: %@";
+"sync.status.disabled" = "Sync is off";
+"sync.status.error" = "Sync error";
+"sync.status.noAccount" = "Sign in to iCloud to sync";
+"sync.status.synced" = "Synced";
+"sync.status.syncing" = "Syncing…";
+"sync.status.unavailable" = "iCloud sync is unavailable";
+"sync.title" = "iCloud Sync";
+
+"analysis.action" = "Ask AI";
+"analysis.regenerate" = "Re-analyze";
+"analysis.running" = "Analyzing…";
+
+"mark.convert" = "Convert to Key Note";
+"mark.delete" = "Delete Mark";
+"mark.emptyLabel" = "Mark";
+"mark.labelPlaceholder" = "Label (optional)";
+"mark.section" = "Time Marks";
+
+"notes.more" = "More Actions";
+"notes.block.add" = "Add Key Note";
+"notes.block.delete" = "Delete";
+"notes.block.deleteMessage" = "Its text and analysis will be removed.";
+"notes.block.deleteTitle" = "Delete this key note?";
+"notes.block.placeholder" = "Add a note or ask AI a question…";
+
+"recording.addNote" = "Add Key Note";
+"recording.mark" = "Mark";
+
+"regen.full" = "Re-transcribe & Summarize";
+"regen.needAudio" = "The recording file is required to re-transcribe.";
+"regen.summarizeOnly" = "Re-summarize Only";
+"regen.title" = "Regenerate";
+
+"analysis.markAction" = "Summarize";
+"analysis.markRegenerate" = "Re-summarize";
+
+"settings.analysisPromptFooter" = "Analysis uses the summary model. Time marks are summarized from the transcript around their time point.";
+"settings.autoAnalyzeMarks" = "Auto-summarize time marks";
+"settings.keyPointPromptSection" = "Key Note Analysis Prompt";
+"settings.markPromptSection" = "Time Mark Summary";
+"settings.restoreDefaultKeyPointPrompt" = "Restore Default Prompt";
+"settings.restoreDefaultMarkPrompt" = "Restore Default Prompt";
+
+"analysis.generatedLabel" = "AI analysis";
+
+"prompt.builtin.minutes" = "
+You are a professional meeting-minutes assistant. Produce minutes strictly from the provided transcript; never add facts that do not appear in it.
+
+Output Markdown with these sections:
+# Meeting Minutes
+## Summary
+## Discussion Points
+## Conclusions & Decisions
+## Action Items
+## Risks & Open Questions
+
+Use a Markdown table for action items with task, owner, and deadline; write “Not specified” for fields the transcript does not provide.
+Merge duplicate information; keep key numbers, proper nouns, and dissenting opinions.
+";
+"prompt.builtin.keyPoint" = "You are a meeting-summary assistant. Summarize and explain the key point based on the meeting transcript.";
+"prompt.builtin.mark" = "
+You are a meeting-summary assistant. Based on the meeting transcript, summarize and explain the discussion around the specified time point:
+what was discussed before and after it, the key conclusions reached, and any action items involved.
+Use only facts that appear in the transcript; never invent. Output Markdown.
+";
+
+"folder.promptMenu" = "Minutes Prompt";
+"folder.useGlobalPrompt" = "Use Global Default";
+
+"settings.addPrompt" = "New Prompt";
+"settings.aiDescriptionPlaceholder" = "Describe the style or focus you want…";
+"settings.aiGeneratePrompt" = "Generate with AI";
+"settings.aiGenerating" = "Generating…";
+"settings.aiPromptName" = "AI Generated";
+"settings.builtinDefault" = "Built-in Default";
+"settings.customPromptName" = "Custom Prompt";
+"settings.globalDefaultPrompt" = "Global Default";
+"settings.promptLibrary" = "Prompt Library";
+"settings.promptName" = "Name";
+"settings.untitledPrompt" = "Untitled Prompt";
+
+"settings.aiGenerateFooter" = "Generating replaces the current prompt name and text.";
+"settings.aiGenerateSuccess" = "Generated and selected a new prompt — edit it above.";
+"settings.aiNeedsSummary" = "Set up a summary model and API key in Models first.";
+
+"settings.promptNameFooter" = "Duplicate names get a number appended automatically.";
+"settings.promptsTitle" = "Prompts";
+
+"settings.generalTitle" = "General";
+
+"settings.analysisPromptsTitle" = "Analysis Prompts";
+"settings.promptMissing" = "Prompt not found";
+"settings.setAsGlobalDefault" = "Use as Global Default";
+
+"settings.analysis.notes" = "Key Notes";
+"settings.analysis.marks" = "Time Marks";
+"settings.analysisTitle" = "Analysis";
+"settings.modelsTitle" = "Models";
+
+"audio.invalidPosition" = "This position is outside the recording.";
+
+"audio.playbackFailed" = "Unable to play the recording.";
+
+"audio.invalidFile" = "The audio file cannot be read.";
+
+"audio.downloadingSource" = "Downloading recording…";
+
+"audio.retryDownload" = "Retry download";
+"settings.local" = "On Device";
+"settings.cloud" = "Cloud";
+"settings.mode" = "Recognition mode";
+"settings.diagnostics" = "Sync diagnostics";
+"settings.incomplete" = "Setup incomplete";
+"settings.configured" = "Fields complete";
+"settings.promptBody" = "Prompt text";
+"settings.customModel" = "Custom Model…";
+"settings.distinguishSpeakers" = "Identify speakers";
+"settings.speakerLocal" = "On-device transcription doesn’t support speaker labels here.";
+"settings.liveTranscript" = "Show transcript while recording";
+"settings.liveTranscriptHint" = "Starting with the next recording, microphone audio streams to the configured OpenAI endpoint using gpt-live-transcribe. The selected model still transcribes the full recording afterward. Both requests may incur charges.";
+"recording.liveConnecting" = "Connecting to live transcription…";
+"recording.live" = "Live transcript preview";
+"recording.liveFailed" = "Live transcription unavailable. Audio is still saved locally.";
+"settings.streamingTranscript" = "OpenAI GPT transcription models show a live preview while processing recorded audio. Whisper waits for the full result.";
+"settings.speakerModelHint" = "Select gpt-4o-transcribe-diarize to enable speaker labels.";
+"settings.speakerMiniMax" = "MiniMax includes speakers with timestamps. When off, labels are removed before saving.";
+"settings.speakerChunks" = "Applies to new transcriptions. Long recordings label speakers separately in each chunk.";
+"settings.estimatedTimes" = "Sentence times are estimated from text length in this mode.";
+"content.tab.minutes" = "Minutes";
+"content.tab.transcript" = "Transcript";
+"content.tab.notes" = "Notes";
+"recording.checkStatus" = "Open app to check recording";
+"recording.confirmStop" = "Confirm stop";
+
+"queue.position" = "Waiting · #%d in queue";
+"queue.counts" = "Importing %d · Waiting %d";
+
+"speaker.rename" = "Rename Speaker";
+"sync.restoringMeeting" = "Restoring %@…";
+"meeting.retryMinutes" = "Retry Minutes Only";
+
+"trash.purgeTitle" = "Permanently Delete “%@”?";
+"trash.purgeMessage" = "The recording, transcript, minutes, and notes will be permanently deleted. You can’t undo this action.";
+"audio.follow" = "Return to Playback";
+"audio.playFromHere" = "Plays the recording from here.";
+"content.picker" = "Meeting Content";
+"menu.meeting" = "Meeting";
+"settings.openModels" = "Open Model Settings";
+"minutes.aiNotice" = "AI-generated minutes. Verify important details.";
+"consent.title" = "Allow Cloud AI Processing?";
+"consent.audio" = "Audio goes to %@ for transcription.";
+"consent.meetingText" = "For minutes and analysis, relevant transcript text, notes, marks, and prompts go to %@.";
+"consent.prompt" = "To generate a prompt, your description and existing template go to %@.";
+"consent.local" = "Transcription runs on this device.";
+"consent.allow" = "Allow";
+"consent.declined" = "Cloud processing canceled. Your recording is saved. Retry to review permissions.";
+"consent.settings" = "Cloud AI and Privacy";
+"consent.reset" = "Reset Cloud AI Permissions";
+"consent.remember" = "The provider’s privacy policy applies. This device remembers permission until you reset it in Settings › Models.";
+"meeting.errorDetails" = "Show Error Details";
+
+"settings.selectModel" = "Select Model";
+"settings.noModels" = "The provider returned no models.";
+"list.clearSearch" = "Clear Search";
+"recording.return" = "Return to Recording";
+"meeting.more" = "More Actions";
+"settings.recordingStorage" = "Recordings on This Device";
+"transcript.copy" = "Copy Text";
+"meeting.info" = "Meeting Info";
+"audio.recordingActive" = "Playback is unavailable while recording.";
+"transcript.find" = "Find in Transcript";
+"transcript.prompt" = "Search text, speakers, or marks";
+"transcript.anchors" = "Marks and Notes";
+"notes.atPlayback" = "Add Note at Playback Position";
+"notes.atSentence" = "Add Note at This Sentence";
+"notes.reviewHint" = "Add a note or ask AI a question.";
+"minutes.empty" = "No Minutes Yet";
+"queue.automatic" = "Processing will start automatically when it’s this meeting’s turn.";
+"progress.preview" = "Transcript preview";
+"transcript.approximate" = "Approximately %@";
+"recording.interrupted" = "Recording was interrupted. Check the audio captured so far and start a new recording to continue.";
+"recording.marksCount" = "%lld marks";
+"settings.invalidServiceURL" = "Enter an HTTP or HTTPS base URL without credentials, a query or a fragment.";
+
+"settings.key.add" = "Add";
+"settings.key.edit" = "Edit";
+"settings.effort" = "Reasoning effort";
+"settings.effort.automatic" = "Default";
+"settings.effort.none" = "None";
+"settings.effort.minimal" = "Minimal";
+"settings.effort.low" = "Low";
+"settings.effort.medium" = "Medium";
+"settings.effort.high" = "High";
+"settings.effort.xhigh" = "Extra high";
+"settings.effort.max" = "Maximum";
+"settings.effort.unavailable" = "Unavailable";
+"settings.effort.hint" = "Applies to minutes, key points and prompt editing. Higher effort usually takes longer and uses more tokens.";
+"settings.effort.compatible" = "Choose a reasoning_effort level supported by your service. Model default omits this parameter.";
+"settings.modelHelp" = "Show details";
+"settings.restoreAddress" = "Restore default URL";
+"settings.effort.short" = "Effort";
+"settings.downloadModel" = "Download";
+"settings.modelReady" = "Ready";
+"settings.searchModels" = "Search or enter a model ID";
+"settings.refreshModels" = "Refresh models";
+"settings.useModel" = "Use “%@”";
