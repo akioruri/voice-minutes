@@ -25,12 +25,14 @@ nonisolated struct Generation: Codable, Hashable, Sendable {
 }
 
 nonisolated extension MeetingRecord {
-    mutating func replaceTranscript(_ sentences: [TranscriptSegment], model: String) {
+    mutating func replaceTranscript(_ sentences: [TranscriptSegment], model: String, summarize: Bool) {
         transcriptRevision = Generation(model: model)
         minutesRevision = Generation()
         segments = sentences
         minutesMarkdown = ""
         stage = .minutes
+        status = summarize ? .processing : .completed
+        errorMessage = nil
     }
 
     mutating func replaceMinutes(_ text: String, model: String) {

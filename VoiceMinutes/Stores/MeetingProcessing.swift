@@ -312,8 +312,11 @@ extension MeetingStore {
                 throw MeetingProcessingError.emptyTranscript
             }
 
-            try saveTranscript(sortedSegments, for: id, model: model)
-            await resummarize(meetingID: id, settings: settings)
+            let summarize = settings.isSummaryConfigured
+            try saveTranscript(sortedSegments, for: id, model: model, summarize: summarize)
+            if summarize {
+                await resummarize(meetingID: id, settings: settings)
+            }
         } catch {
             if let index = meetings.firstIndex(where: { $0.id == id }) {
                 mutateMeeting(at: index) {
@@ -327,10 +330,10 @@ extension MeetingStore {
     }
 
     /// Commit the transcript before summary generation so a failed summary keeps the audio edits.
-    private func saveTranscript(_ segments: [TranscriptSegment], for id: UUID, model: String) throws {
+    private func saveTranscript(_ segments: [TranscriptSegment], for id: UUID, model: String, summarize: Bool) throws {
         guard let index = meetings.firstIndex(where: { $0.id == id }), let database else { return }
         var next = meetings[index]
-        next.replaceTranscript(segments, model: model)
+        next.replaceTranscript(segments, model: model, summarize: summarize)
         next.touch()
         try database.commit(meetings: [next])
         mutateMeeting(at: index) { $0 = next }

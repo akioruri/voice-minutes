@@ -555,11 +555,17 @@ struct LibraryDatabaseTests {
         let stillThere = try second.expanded(summary)
         precondition(stillThere.segments.count == 3600)
         var latest = stillThere
-        latest.replaceTranscript([TranscriptSegment(start:0,end:1,text:"replacement")],model:"local")
+        let sentences = [TranscriptSegment(start: 0, end: 1, text: "replacement")]
+        latest.replaceTranscript(sentences, model: "cloud", summarize: true)
+        precondition(latest.status == .processing && latest.needsMinutesOnly)
+        latest.errorMessage = "previous error"
+        latest.replaceTranscript(sentences, model: "local", summarize: false)
+        precondition(latest.status == .completed && latest.errorMessage == nil)
         try second.commit(meetings:[latest])
         let reopened = try LibraryDatabase(url:path)
         let replacement = try reopened.expanded(reopened.meetings[value.id]!)
         let empty = try reopened.rows("Minutes")
+        precondition(replacement.status == .completed && replacement.errorMessage == nil)
         precondition(replacement.segments.count == 1 && replacement.minutesMarkdown.isEmpty && empty.isEmpty)
         let window = try reopened.uploadWindow(audio:true,excluding:[])
         precondition(window.count == 160 && window.first?.removing == true)
