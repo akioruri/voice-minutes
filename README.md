@@ -9,7 +9,7 @@ across your devices through iCloud.
 
 ## Features
 
-- **Recording** — pause/resume, silence-aware chunking; files stay in the app
+- **Recording** — Record locally and split audio at quiet points for cloud transcription. Files stay in the app
   sandbox.
 - **iPhone Live Activities** show recording time and mark count on the Lock Screen and expanded Dynamic Island. Tap to return to the recording. Meeting titles and content stay private.
 - **Transcription** — Apple on-device Speech (offline, timestamped) or your own
@@ -73,6 +73,10 @@ meeting's context menu or its More menu. Each linked library stays with its
 original iCloud account. Sign back in to that account to resume syncing it.
 
 ## Privacy
+
+[Privacy policy](PRIVACY.md) · [Support](https://github.com/akioruri/voice-minutes/issues)
+
+Use a direct HTTPS API URL. Redirects are blocked. Without a summary model, transcription finishes with a transcript alone. Live audio and recorded audio require separate permissions.
 
 - Recordings and transcripts live in the app sandbox; with sync enabled they
   are stored in **your own iCloud private database** — the developer cannot
